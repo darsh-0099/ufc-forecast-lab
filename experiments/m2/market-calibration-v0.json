@@ -1,0 +1,448 @@
+{
+  "source_report": "5be8a9cb196ee589ae45d55972945d19944dc66b",
+  "dataset_blob": "42d406ae2c3e0fe04855697bef151d45146da0fe",
+  "n_total": 2471,
+  "limitations": "Historical open/close columns are publisher-supplied probabilities. No exact observation timestamps; opening prices cannot establish 48–72h availability; closing is benchmark only. Fight identity/market crosswalk not independently audited. Exploratory grid uses previously examined evaluation periods; no promotion or hyperparameter selection on these results.",
+  "all": {
+    "logistic": {
+      "n": 2471,
+      "picks": 2399,
+      "accuracy": 0.6006669445602334,
+      "brier": 0.2347614960505015,
+      "log_loss": 0.6618278617094212,
+      "calibration": [
+        {
+          "min": 0.5,
+          "n": 1620,
+          "mean_confidence": 0.5473049641833354,
+          "accuracy": 0.5537037037037037
+        },
+        {
+          "min": 0.6,
+          "n": 657,
+          "mean_confidence": 0.6420959602084121,
+          "accuracy": 0.6818873668188736
+        },
+        {
+          "min": 0.7,
+          "n": 115,
+          "mean_confidence": 0.7336623443479194,
+          "accuracy": 0.7913043478260869
+        },
+        {
+          "min": 0.8,
+          "n": 7,
+          "mean_confidence": 0.820334835351199,
+          "accuracy": 0.7142857142857143
+        },
+        {
+          "min": 0.9,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        }
+      ]
+    },
+    "elo": {
+      "n": 2471,
+      "picks": 2394,
+      "accuracy": 0.5651629072681704,
+      "brier": 0.2456952484001468,
+      "log_loss": 0.6844906314974597,
+      "calibration": [
+        {
+          "min": 0.5,
+          "n": 2344,
+          "mean_confidence": 0.5286475682023511,
+          "accuracy": 0.5618600682593856
+        },
+        {
+          "min": 0.6,
+          "n": 50,
+          "mean_confidence": 0.6164366689729031,
+          "accuracy": 0.72
+        },
+        {
+          "min": 0.7,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "min": 0.8,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "min": 0.9,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        }
+      ]
+    }
+  },
+  "matched_open": {
+    "logistic": {
+      "n": 2448,
+      "picks": 2377,
+      "accuracy": 0.6015986537652503,
+      "brier": 0.2347633138259772,
+      "log_loss": 0.6618389742678906,
+      "calibration": [
+        {
+          "min": 0.5,
+          "n": 1604,
+          "mean_confidence": 0.5473457462179144,
+          "accuracy": 0.5554862842892768
+        },
+        {
+          "min": 0.6,
+          "n": 652,
+          "mean_confidence": 0.642151342878268,
+          "accuracy": 0.6809815950920245
+        },
+        {
+          "min": 0.7,
+          "n": 114,
+          "mean_confidence": 0.7336784464095132,
+          "accuracy": 0.7894736842105263
+        },
+        {
+          "min": 0.8,
+          "n": 7,
+          "mean_confidence": 0.820334835351199,
+          "accuracy": 0.7142857142857143
+        },
+        {
+          "min": 0.9,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        }
+      ]
+    },
+    "market": {
+      "n": 2448,
+      "picks": 2374,
+      "accuracy": 0.6722830665543387,
+      "brier": 0.21240595595179804,
+      "log_loss": 0.613453871313527,
+      "calibration": [
+        {
+          "min": 0.5,
+          "n": 728,
+          "mean_confidence": 0.5600733516483523,
+          "accuracy": 0.5755494505494505
+        },
+        {
+          "min": 0.6,
+          "n": 1006,
+          "mean_confidence": 0.6475109343936397,
+          "accuracy": 0.6481113320079522
+        },
+        {
+          "min": 0.7,
+          "n": 505,
+          "mean_confidence": 0.7424099009901015,
+          "accuracy": 0.805940594059406
+        },
+        {
+          "min": 0.8,
+          "n": 129,
+          "mean_confidence": 0.8318271317829459,
+          "accuracy": 0.875968992248062
+        },
+        {
+          "min": 0.9,
+          "n": 6,
+          "mean_confidence": 0.9112,
+          "accuracy": 0.8333333333333334
+        }
+      ]
+    },
+    "exploratory_weights": [
+      {
+        "w": 0,
+        "n": 2448,
+        "picks": 2377,
+        "accuracy": 0.6015986537652503,
+        "brier": 0.2347633138259772,
+        "log_loss": 0.6618389742678906,
+        "calibration": [
+          {
+            "min": 0.5,
+            "n": 1604,
+            "mean_confidence": 0.5473457462179144,
+            "accuracy": 0.5554862842892768
+          },
+          {
+            "min": 0.6,
+            "n": 652,
+            "mean_confidence": 0.642151342878268,
+            "accuracy": 0.6809815950920245
+          },
+          {
+            "min": 0.7,
+            "n": 114,
+            "mean_confidence": 0.7336784464095132,
+            "accuracy": 0.7894736842105263
+          },
+          {
+            "min": 0.8,
+            "n": 7,
+            "mean_confidence": 0.820334835351199,
+            "accuracy": 0.7142857142857143
+          },
+          {
+            "min": 0.9,
+            "n": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          }
+        ]
+      },
+      {
+        "w": 0.25,
+        "n": 2448,
+        "picks": 2448,
+        "accuracy": 0.6531862745098039,
+        "brier": 0.22545445724729526,
+        "log_loss": 0.6426041059947016,
+        "calibration": [
+          {
+            "min": 0.5,
+            "n": 1602,
+            "mean_confidence": 0.5483359490437875,
+            "accuracy": 0.6073657927590512
+          },
+          {
+            "min": 0.6,
+            "n": 693,
+            "mean_confidence": 0.6397734685249324,
+            "accuracy": 0.7186147186147186
+          },
+          {
+            "min": 0.7,
+            "n": 145,
+            "mean_confidence": 0.7323359074045617,
+            "accuracy": 0.8482758620689655
+          },
+          {
+            "min": 0.8,
+            "n": 8,
+            "mean_confidence": 0.824477483384548,
+            "accuracy": 0.625
+          },
+          {
+            "min": 0.9,
+            "n": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          }
+        ]
+      },
+      {
+        "w": 0.5,
+        "n": 2448,
+        "picks": 2448,
+        "accuracy": 0.6781045751633987,
+        "brier": 0.21862527874203821,
+        "log_loss": 0.6281481090828165,
+        "calibration": [
+          {
+            "min": 0.5,
+            "n": 1318,
+            "mean_confidence": 0.5511336383691832,
+            "accuracy": 0.6229135053110774
+          },
+          {
+            "min": 0.6,
+            "n": 903,
+            "mean_confidence": 0.6391865287778276,
+            "accuracy": 0.7120708748615725
+          },
+          {
+            "min": 0.7,
+            "n": 213,
+            "mean_confidence": 0.7366751153997291,
+            "accuracy": 0.863849765258216
+          },
+          {
+            "min": 0.8,
+            "n": 14,
+            "mean_confidence": 0.8260321874736917,
+            "accuracy": 0.8571428571428571
+          },
+          {
+            "min": 0.9,
+            "n": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          }
+        ]
+      },
+      {
+        "w": 0.75,
+        "n": 2448,
+        "picks": 2448,
+        "accuracy": 0.670751633986928,
+        "brier": 0.21427577831020606,
+        "log_loss": 0.6183282631580613,
+        "calibration": [
+          {
+            "min": 0.5,
+            "n": 1035,
+            "mean_confidence": 0.554874308705433,
+            "accuracy": 0.591304347826087
+          },
+          {
+            "min": 0.6,
+            "n": 1034,
+            "mean_confidence": 0.6449954456231612,
+            "accuracy": 0.6827852998065764
+          },
+          {
+            "min": 0.7,
+            "n": 329,
+            "mean_confidence": 0.7370645099266595,
+            "accuracy": 0.851063829787234
+          },
+          {
+            "min": 0.8,
+            "n": 50,
+            "mean_confidence": 0.8252369527962796,
+            "accuracy": 0.88
+          },
+          {
+            "min": 0.9,
+            "n": 0,
+            "mean_confidence": null,
+            "accuracy": null
+          }
+        ]
+      },
+      {
+        "w": 1,
+        "n": 2448,
+        "picks": 2374,
+        "accuracy": 0.6722830665543387,
+        "brier": 0.21240595595179804,
+        "log_loss": 0.613453871313527,
+        "calibration": [
+          {
+            "min": 0.5,
+            "n": 728,
+            "mean_confidence": 0.5600733516483523,
+            "accuracy": 0.5755494505494505
+          },
+          {
+            "min": 0.6,
+            "n": 1006,
+            "mean_confidence": 0.6475109343936397,
+            "accuracy": 0.6481113320079522
+          },
+          {
+            "min": 0.7,
+            "n": 505,
+            "mean_confidence": 0.7424099009901015,
+            "accuracy": 0.805940594059406
+          },
+          {
+            "min": 0.8,
+            "n": 129,
+            "mean_confidence": 0.8318271317829459,
+            "accuracy": 0.875968992248062
+          },
+          {
+            "min": 0.9,
+            "n": 6,
+            "mean_confidence": 0.9112,
+            "accuracy": 0.8333333333333334
+          }
+        ]
+      }
+    ]
+  },
+  "matched_close": {
+    "logistic": {
+      "n": 2448,
+      "picks": 2377,
+      "accuracy": 0.6015986537652503,
+      "brier": 0.2347633138259772,
+      "log_loss": 0.6618389742678906,
+      "calibration": [
+        {
+          "min": 0.5,
+          "n": 1604,
+          "mean_confidence": 0.5473457462179144,
+          "accuracy": 0.5554862842892768
+        },
+        {
+          "min": 0.6,
+          "n": 652,
+          "mean_confidence": 0.642151342878268,
+          "accuracy": 0.6809815950920245
+        },
+        {
+          "min": 0.7,
+          "n": 114,
+          "mean_confidence": 0.7336784464095132,
+          "accuracy": 0.7894736842105263
+        },
+        {
+          "min": 0.8,
+          "n": 7,
+          "mean_confidence": 0.820334835351199,
+          "accuracy": 0.7142857142857143
+        },
+        {
+          "min": 0.9,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        }
+      ]
+    },
+    "market": {
+      "n": 2448,
+      "picks": 2444,
+      "accuracy": 0.6923076923076923,
+      "brier": 0.20242637695669938,
+      "log_loss": 0.5906821165363975,
+      "calibration": [
+        {
+          "min": 0.5,
+          "n": 705,
+          "mean_confidence": 0.5532706382978717,
+          "accuracy": 0.574468085106383
+        },
+        {
+          "min": 0.6,
+          "n": 908,
+          "mean_confidence": 0.6501452643171796,
+          "accuracy": 0.6596916299559471
+        },
+        {
+          "min": 0.7,
+          "n": 544,
+          "mean_confidence": 0.7468886029411773,
+          "accuracy": 0.7867647058823529
+        },
+        {
+          "min": 0.8,
+          "n": 278,
+          "mean_confidence": 0.8373924460431649,
+          "accuracy": 0.9064748201438849
+        },
+        {
+          "min": 0.9,
+          "n": 9,
+          "mean_confidence": 0.9100333333333334,
+          "accuracy": 0.8888888888888888
+        }
+      ]
+    }
+  }
+}
