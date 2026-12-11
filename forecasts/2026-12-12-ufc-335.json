@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "event_id": "ufc-335",
+  "event_start": "2026-12-12T17:00:00-05:00",
+  "forecast_at": "2026-12-11T01:03:53-05:00",
+  "fights": [
+    {
+      "fight_id": "ufc335-01",
+      "fighter_a": "Charles Oliveira",
+      "fighter_b": "Diego Lopes",
+      "p_a": 0.563617,
+      "m0_a": 0.56,
+      "market_a": 0.574468,
+      "methods": {
+        "a_ko": 0.129632,
+        "a_sub": 0.315626,
+        "a_dec": 0.118359,
+        "b_ko": 0.209464,
+        "b_sub": 0.122187,
+        "b_dec": 0.104732
+      }
+    },
+    {
+      "fight_id": "ufc335-02",
+      "fighter_a": "Alex Pereira",
+      "fighter_b": "Sergei Pavlovich",
+      "p_a": 0.418391,
+      "m0_a": 0.43,
+      "market_a": 0.383562,
+      "methods": {
+        "a_ko": 0.317977,
+        "a_sub": 0.008368,
+        "a_dec": 0.092046,
+        "b_ko": 0.476919,
+        "b_sub": 0.011632,
+        "b_dec": 0.093058
+      }
+    },
+    {
+      "fight_id": "ufc335-03",
+      "fighter_a": "Brandon Moreno",
+      "fighter_b": "Charles Johnson",
+      "p_a": 0.656393,
+      "m0_a": 0.65,
+      "market_a": 0.675573,
+      "methods": {
+        "a_ko": 0.144406,
+        "a_sub": 0.15097,
+        "a_dec": 0.361017,
+        "b_ko": 0.109954,
+        "b_sub": 0.051541,
+        "b_dec": 0.182112
+      }
+    },
+    {
+      "fight_id": "ufc335-04",
+      "fighter_a": "King Green",
+      "fighter_b": "Jared Gordon",
+      "p_a": 0.596393,
+      "m0_a": 0.57,
+      "market_a": 0.675573,
+      "methods": {
+        "a_ko": 0.190846,
+        "a_sub": 0.035784,
+        "a_dec": 0.369763,
+        "b_ko": 0.100902,
+        "b_sub": 0.052469,
+        "b_dec": 0.250236
+      }
+    },
+    {
+      "fight_id": "ufc335-05",
+      "fighter_a": "Damian Pinas",
+      "fighter_b": "Chris Ewert",
+      "p_a": 0.808283,
+      "m0_a": 0.78,
+      "market_a": 0.89313,
+      "methods": {
+        "a_ko": 0.614295,
+        "a_sub": 0.064663,
+        "a_dec": 0.129325,
+        "b_ko": 0.076687,
+        "b_sub": 0.042178,
+        "b_dec": 0.072852
+      }
+    },
+    {
+      "fight_id": "ufc335-06",
+      "fighter_a": "Kyler Phillips",
+      "fighter_b": "Ethyn Ewing",
+      "p_a": 0.397201,
+      "m0_a": 0.43,
+      "market_a": 0.298805,
+      "methods": {
+        "a_ko": 0.071496,
+        "a_sub": 0.075468,
+        "a_dec": 0.250237,
+        "b_ko": 0.253176,
+        "b_sub": 0.048224,
+        "b_dec": 0.301399
+      }
+    },
+    {
+      "fight_id": "ufc335-07",
+      "fighter_a": "Chase Hooper",
+      "fighter_b": "Chris Padilla",
+      "p_a": 0.454153,
+      "m0_a": 0.48,
+      "market_a": 0.376611,
+      "methods": {
+        "a_ko": 0.054498,
+        "a_sub": 0.258867,
+        "a_dec": 0.140788,
+        "b_ko": 0.234714,
+        "b_sub": 0.125545,
+        "b_dec": 0.185588
+      }
+    },
+    {
+      "fight_id": "ufc335-08",
+      "fighter_a": "Chris Gutierrez",
+      "fighter_b": "Cody Haddon",
+      "p_a": 0.349782,
+      "m0_a": 0.38,
+      "market_a": 0.259128,
+      "methods": {
+        "a_ko": 0.087446,
+        "a_sub": 0.013991,
+        "a_dec": 0.248345,
+        "b_ko": 0.214572,
+        "b_sub": 0.078026,
+        "b_dec": 0.35762
+      }
+    },
+    {
+      "fight_id": "ufc335-09",
+      "fighter_a": "Quentin Pasley",
+      "fighter_b": "Junior Tafa",
+      "p_a": 0.650218,
+      "m0_a": 0.62,
+      "market_a": 0.740872,
+      "methods": {
+        "a_ko": 0.292598,
+        "a_sub": 0.195065,
+        "a_dec": 0.162555,
+        "b_ko": 0.262337,
+        "b_sub": 0.013991,
+        "b_dec": 0.073454
+      }
+    },
+    {
+      "fight_id": "ufc335-10",
+      "fighter_a": "Jacqueline Cavalcanti",
+      "fighter_b": "Michelle Montague",
+      "p_a": 0.507201,
+      "m0_a": 0.54,
+      "market_a": 0.408805,
+      "methods": {
+        "a_ko": 0.111584,
+        "a_sub": 0.010144,
+        "a_dec": 0.385473,
+        "b_ko": 0.014784,
+        "b_sub": 0.192192,
+        "b_dec": 0.285823
+      }
+    },
+    {
+      "fight_id": "ufc335-11",
+      "fighter_a": "Malcolm Wellmaker",
+      "fighter_b": "John Yannis",
+      "p_a": 0.537799,
+      "m0_a": 0.52,
+      "market_a": 0.591195,
+      "methods": {
+        "a_ko": 0.274277,
+        "a_sub": 0.037646,
+        "a_dec": 0.225876,
+        "b_ko": 0.152526,
+        "b_sub": 0.083196,
+        "b_dec": 0.226479
+      }
+    },
+    {
+      "fight_id": "ufc335-12",
+      "fighter_a": "Angela Hill",
+      "fighter_b": "Shanelle Dyer",
+      "p_a": 0.302187,
+      "m0_a": 0.3,
+      "market_a": 0.308748,
+      "methods": {
+        "a_ko": 0.039284,
+        "a_sub": 0.015109,
+        "a_dec": 0.247794,
+        "b_ko": 0.265169,
+        "b_sub": 0.048847,
+        "b_dec": 0.383797
+      }
+    },
+    {
+      "fight_id": "ufc335-13",
+      "fighter_a": "Roque Conceição",
+      "fighter_b": "Nilson Rojas",
+      "p_a": 0.58453,
+      "m0_a": 0.56,
+      "market_a": 0.65812,
+      "methods": {
+        "a_ko": 0.140287,
+        "a_sub": 0.18705,
+        "a_dec": 0.257193,
+        "b_ko": 0.124641,
+        "b_sub": 0.078939,
+        "b_dec": 0.21189
+      }
+    }
+  ]
+}
