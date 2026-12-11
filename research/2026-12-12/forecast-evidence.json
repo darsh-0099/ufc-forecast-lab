@@ -1,0 +1,344 @@
+{
+  "event_id": "ufc-335",
+  "forecast_at": "2026-12-11T01:03:53-05:00",
+  "status": "late prospective; official weigh-ins pending",
+  "model": "M0 analyst heuristic (limited verified features); M1 75% M0 + 25% proportional de-vig market; no trained coefficients",
+  "limitations": "Analyst priors not fitted or Elo-derived; numerical opponent adjustment, complete age/reach/stance and historical feature extraction unavailable. Conditional methods are analyst estimates, not fitted hazards. Draw/NC excluded per schema. No physical simulation. Market page cached snapshots vary; one complete snapshot used consistently.",
+  "sources": [
+    "https://www.ufc.com/event/ufc-335",
+    "https://www.ufc.com/news/how-watch-and-stream-ufc",
+    "https://www.ufc.com/news/fight-fight-preview-ufc-335-oliveira-vs-lopes",
+    "https://www.ufc.com/news/oliveira-defends-bmf-title-against-lopes-pereira-faces-pavlovich-ufc-335",
+    "https://www.ufc.com/news/fighters-on-the-rise-ufc-335-oliveira-vs-lopes-ewing-pinas-dyer",
+    "https://www.ufc.com/athlete/charles-oliveira",
+    "https://www.ufc.com/athlete/ethyn-ewing",
+    "https://www.ufc.com/athlete/jacqueline-cavalcanti",
+    "https://www.ufc.com/athlete/michelle-montague",
+    "https://www.ufc.com/athlete/chase-hooper",
+    "https://www.ufc.com/athlete/chris-padilla",
+    "https://www.ufc.com/athlete/cody-haddon",
+    "https://www.ufc.com/athlete/charles-johnson",
+    "https://www.ufc.com/news/cody-haddon-thrilled-with-an-opportunity-to-climb-the-ladder-ufc-335",
+    "https://www.ufc.com/news/quentin-pasley-debut-to-watch-ufc-335"
+  ],
+  "simulation": {
+    "algorithm": "LCG32: state=(1664525*state+1013904223) mod 2^32, u=state/2^32; first cumulative branch strictly greater than u; continuous stream in listed fight order",
+    "seed": 2026121101,
+    "draws_per_fight": 100000,
+    "total_draws": 1300000
+  },
+  "fights": [
+    {
+      "fight_id": "ufc335-01",
+      "odds_a": -150,
+      "odds_b": 125,
+      "conditional_a": [
+        0.23,
+        0.56,
+        0.21
+      ],
+      "conditional_b": [
+        0.48,
+        0.28,
+        0.24
+      ],
+      "drivers": "Oliveira has 22 submission wins and established lightweight experience; Lopes moving up and younger, with dangerous finishing ability. Five rounds increase finish exposure.",
+      "counts": {
+        "a_ko": 13048,
+        "a_sub": 31454,
+        "a_dec": 11827,
+        "b_ko": 20847,
+        "b_sub": 12336,
+        "b_dec": 10488
+      }
+    },
+    {
+      "fight_id": "ufc335-02",
+      "odds_a": 150,
+      "odds_b": -180,
+      "conditional_a": [
+        0.76,
+        0.02,
+        0.22
+      ],
+      "conditional_b": [
+        0.82,
+        0.02,
+        0.16
+      ],
+      "drivers": "Pereira's kickboxing is elite but heavyweight transition, age and Pavlovich's knockout power/reach increase risk.",
+      "counts": {
+        "a_ko": 31928,
+        "a_sub": 845,
+        "a_dec": 9197,
+        "b_ko": 47462,
+        "b_sub": 1177,
+        "b_dec": 9391
+      }
+    },
+    {
+      "fight_id": "ufc335-03",
+      "odds_a": -240,
+      "odds_b": 195,
+      "conditional_a": [
+        0.22,
+        0.23,
+        0.55
+      ],
+      "conditional_b": [
+        0.32,
+        0.15,
+        0.53
+      ],
+      "drivers": "Moreno's championship-level opposition and grappling diversity favor him; Johnson's pace and recent activity keep it competitive.",
+      "counts": {
+        "a_ko": 14513,
+        "a_sub": 15072,
+        "a_dec": 36128,
+        "b_ko": 11062,
+        "b_sub": 5180,
+        "b_dec": 18045
+      }
+    },
+    {
+      "fight_id": "ufc335-04",
+      "odds_a": -240,
+      "odds_b": 195,
+      "conditional_a": [
+        0.32,
+        0.06,
+        0.62
+      ],
+      "conditional_b": [
+        0.25,
+        0.13,
+        0.62
+      ],
+      "drivers": "Green's striking volume favors him at range; age, recent damage and Gordon's pressure reduce confidence; prior meeting ended NC.",
+      "counts": {
+        "a_ko": 19084,
+        "a_sub": 3681,
+        "a_dec": 36896,
+        "b_ko": 9992,
+        "b_sub": 5237,
+        "b_dec": 25110
+      }
+    },
+    {
+      "fight_id": "ufc335-05",
+      "odds_a": -1300,
+      "odds_b": 800,
+      "conditional_a": [
+        0.76,
+        0.08,
+        0.16
+      ],
+      "conditional_b": [
+        0.4,
+        0.22,
+        0.38
+      ],
+      "drivers": "Pinas has three UFC wins in 2026 and knockout momentum; debuting replacement Ewert and light-heavyweight booking introduce uncertainty.",
+      "counts": {
+        "a_ko": 61118,
+        "a_sub": 6711,
+        "a_dec": 12955,
+        "b_ko": 7696,
+        "b_sub": 4197,
+        "b_dec": 7323
+      }
+    },
+    {
+      "fight_id": "ufc335-06",
+      "odds_a": 220,
+      "odds_b": -275,
+      "conditional_a": [
+        0.18,
+        0.19,
+        0.63
+      ],
+      "conditional_b": [
+        0.42,
+        0.08,
+        0.5
+      ],
+      "drivers": "Phillips has three consecutive losses but stronger established opposition; Ewing has ten consecutive wins, 7.44 SLpM in limited sample.",
+      "counts": {
+        "a_ko": 7017,
+        "a_sub": 7478,
+        "a_dec": 25245,
+        "b_ko": 25279,
+        "b_sub": 4857,
+        "b_dec": 30124
+      }
+    },
+    {
+      "fight_id": "ufc335-07",
+      "odds_a": 155,
+      "odds_b": -185,
+      "conditional_a": [
+        0.12,
+        0.57,
+        0.31
+      ],
+      "conditional_b": [
+        0.43,
+        0.23,
+        0.34
+      ],
+      "drivers": "Hooper's submission access (9 career submissions) vs Padilla's diverse finishing and recent win over Haqparast; Hooper's recent stoppage losses matter.",
+      "counts": {
+        "a_ko": 5494,
+        "a_sub": 26025,
+        "a_dec": 14090,
+        "b_ko": 23203,
+        "b_sub": 12592,
+        "b_dec": 18596
+      }
+    },
+    {
+      "fight_id": "ufc335-08",
+      "odds_a": 270,
+      "odds_b": -340,
+      "conditional_a": [
+        0.25,
+        0.04,
+        0.71
+      ],
+      "conditional_b": [
+        0.33,
+        0.12,
+        0.55
+      ],
+      "drivers": "Haddon's momentum and 9-1 record versus Gutierrez's experience and demonstrated durability; lower finish expectation than Haddon's career mix.",
+      "counts": {
+        "a_ko": 8565,
+        "a_sub": 1370,
+        "a_dec": 24860,
+        "b_ko": 21594,
+        "b_sub": 7822,
+        "b_dec": 35789
+      }
+    },
+    {
+      "fight_id": "ufc335-09",
+      "odds_a": -340,
+      "odds_b": 270,
+      "conditional_a": [
+        0.45,
+        0.3,
+        0.25
+      ],
+      "conditional_b": [
+        0.75,
+        0.04,
+        0.21
+      ],
+      "drivers": "Unbeaten debutant Pasley has upside; Tafa has UFC experience and knockout power; very small sample warrants shrinkage.",
+      "counts": {
+        "a_ko": 29243,
+        "a_sub": 19623,
+        "a_dec": 16100,
+        "b_ko": 26343,
+        "b_sub": 1308,
+        "b_dec": 7383
+      }
+    },
+    {
+      "fight_id": "ufc335-10",
+      "odds_a": 135,
+      "odds_b": -160,
+      "conditional_a": [
+        0.22,
+        0.02,
+        0.76
+      ],
+      "conditional_b": [
+        0.03,
+        0.39,
+        0.58
+      ],
+      "drivers": "Cavalcanti 5.30 SLpM and 86% takedown defense versus Montague 3.50 takedowns/15 and six submission wins; stylistic uncertainty.",
+      "counts": {
+        "a_ko": 11085,
+        "a_sub": 955,
+        "a_dec": 38576,
+        "b_ko": 1467,
+        "b_sub": 19412,
+        "b_dec": 28505
+      }
+    },
+    {
+      "fight_id": "ufc335-11",
+      "odds_a": -160,
+      "odds_b": 135,
+      "conditional_a": [
+        0.51,
+        0.07,
+        0.42
+      ],
+      "conditional_b": [
+        0.33,
+        0.18,
+        0.49
+      ],
+      "drivers": "Wellmaker's striking power versus recent setbacks and featherweight matchup; sparse comparable data limits conviction.",
+      "counts": {
+        "a_ko": 27390,
+        "a_sub": 3851,
+        "a_dec": 22480,
+        "b_ko": 15125,
+        "b_sub": 8499,
+        "b_dec": 22655
+      }
+    },
+    {
+      "fight_id": "ufc335-12",
+      "odds_a": 210,
+      "odds_b": -260,
+      "conditional_a": [
+        0.13,
+        0.05,
+        0.82
+      ],
+      "conditional_b": [
+        0.38,
+        0.07,
+        0.55
+      ],
+      "drivers": "Hill has much deeper UFC experience but age-related risk; Dyer enters after two UFC stoppage wins; prospect uncertainty.",
+      "counts": {
+        "a_ko": 3778,
+        "a_sub": 1527,
+        "a_dec": 24765,
+        "b_ko": 26454,
+        "b_sub": 4952,
+        "b_dec": 38524
+      }
+    },
+    {
+      "fight_id": "ufc335-13",
+      "odds_a": -220,
+      "odds_b": 180,
+      "conditional_a": [
+        0.24,
+        0.32,
+        0.44
+      ],
+      "conditional_b": [
+        0.3,
+        0.19,
+        0.51
+      ],
+      "drivers": "Conceição earned a contract by submission after a prior DWCS defeat; Rojas has UFC exposure and full camp. Limited comparable data.",
+      "counts": {
+        "a_ko": 14109,
+        "a_sub": 18674,
+        "a_dec": 25759,
+        "b_ko": 12482,
+        "b_sub": 7924,
+        "b_dec": 21052
+      }
+    }
+  ]
+}
