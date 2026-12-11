@@ -1,0 +1,57 @@
+{
+  "source": "Bair, N. (2026), UFC Data v0.1.1, https://doi.org/10.5281/zenodo.23458636",
+  "blob": "42d406ae2c3e0fe04855697bef151d45146da0fe",
+  "scope": "Internal consistency audit, not independent source validation. Publisher-stated CC BY 4.0; upstream rights remain unresolved. No raw rows redistributed. No exact odds observation timestamps, so no forecast-cutoff eligibility established.",
+  "tests": "8 assertions passed",
+  "rows": 6743,
+  "events": 566,
+  "fighters": 2067,
+  "dateRange": [
+    "2013-02-16",
+    "2026-10-10"
+  ],
+  "errors": {
+    "duplicateId": 0,
+    "duplicatePairDay": 0,
+    "invalidIdentity": 0,
+    "invalidDate": 0
+  },
+  "normalizedNameCollisions": 1,
+  "idsWithMultipleNormalizedNames": 0,
+  "duplicateFighterDays": 0,
+  "outcomes": {
+    "W/L": 3816,
+    "L/W": 2802,
+    "D/D": 50,
+    "NC/NC": 75
+  },
+  "methods": {
+    "submission": 1187,
+    "decision": 3303,
+    "ko_tko": 2161,
+    "dq": 16,
+    "could_not_continue": 29,
+    "overturned": 47
+  },
+  "missingFighterRows": {
+    "age": 1,
+    "reach_cm": 295,
+    "height_cm": 3,
+    "stance": 38
+  },
+  "rank": {
+    "present": 3824,
+    "onOrAfter": 0
+  },
+  "odds": {
+    "open": 6705,
+    "close": 6705,
+    "openInvalid": 0,
+    "closeInvalid": 0,
+    "dateMismatch": 737,
+    "dateMissing": 0,
+    "openArithmeticMismatch": 0,
+    "openArithmeticChecked": 6705
+  },
+  "audit_code_commit": "ecb3e1c19ae918ae5f6a9f2cf1a8f014c833f304"
+}
