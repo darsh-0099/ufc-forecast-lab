@@ -1,0 +1,14 @@
+{
+  "event_id": "ufc-335",
+  "recorded_at": "2026-12-12T18:45:36-05:00",
+  "kind": "note",
+  "fight_id": "ufc335-09",
+  "note": "Post-start documentation of reported weigh-in, not a forecast revision. Sherdog reports Pasley 214.5 lb and Tafa 221.5 lb (missed weight); official event listing calls bout catchweight; Yahoo reports 222 lb catchweight. Original contractual limit and penalty not independently verified. Conflicting aggregator reports no misses; retain uncertainty. No cancellation identified.",
+  "sources": [
+    "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971/amp",
+    "https://www.ufc.com/event/ufc-335",
+    "https://ca.sports.yahoo.com/news/live/ufc-335-live-results-oliveira-vs-lopes-updates-round-by-round-scoring-for-tonights-bmf-fights-191500193.html",
+    "https://ufc.propbetedge.ai/weigh-ins"
+  ],
+  "forecast_unchanged": true
+}
