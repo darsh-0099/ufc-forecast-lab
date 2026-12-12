@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/nlbair/ufc-data/tree/v0.1.1",
+  "blob": "42d406ae2c3e0fe04855697bef151d45146da0fe",
+  "code_commit": "3349a49c5a72010a067961b93d0fd247ded385e7",
+  "tests": 5,
+  "limitations": "Internal audit only. Date agreement is not observation-time evidence. No raw data or names published. Upstream rights unresolved.",
+  "rows": 6743,
+  "offsets": {
+    "0": 5968,
+    "1": 737
+  },
+  "missing": 0,
+  "rankLate": 0,
+  "normalizedCollisionGroups": 1,
+  "eventGroups": 566,
+  "eventsWithMultipleMarketLabels": 88,
+  "cutoffCertifiedMarketRows": 0
+}
