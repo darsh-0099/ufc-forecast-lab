@@ -1,0 +1,310 @@
+{
+  "event_id": "ufc-335",
+  "forecast_blob": "db6bc43ddbb66d3b90fd4da7ccf31e14171d91c2",
+  "evidence_blob": "03b03941666fdb1a836793aefa37730a60360229",
+  "replay": {
+    "draws": 1300000,
+    "exact": true
+  },
+  "sources": [
+    "https://www.ufc.com/event/ufc-335?page=1",
+    "https://sports.yahoo.com/mma/articles/ufc-335-full-event-results-045548814.html",
+    "https://www.mmafighting.com/ufc/525699/ufc-335-results-oliveira-vs-lopes",
+    "https://www.fightful.com/mma/ufc-335-oliveira-vs-lopes-results-12-12/"
+  ],
+  "limitations": [
+    "Montague method disputed: injury TKO used provisionally; technical submission alternative does not change exact pick correctness.",
+    "Closing odds timestamps not verified; frozen market only.",
+    "No contest excluded."
+  ],
+  "rows": [
+    {
+      "fight_id": "ufc335-01",
+      "fighter_a": "Charles Oliveira",
+      "fighter_b": "Diego Lopes",
+      "actual": "b_ko",
+      "p_a": 0.563617,
+      "m0_a": 0.56,
+      "market_a": 0.574468,
+      "pick": "a",
+      "method_pick": "a_sub",
+      "decision_probability": 0.223091,
+      "confidence": 0.563617,
+      "winner_correct": false,
+      "exact_correct": false,
+      "decision_correct": true
+    },
+    {
+      "fight_id": "ufc335-02",
+      "fighter_a": "Alex Pereira",
+      "fighter_b": "Sergei Pavlovich",
+      "actual": "a_ko",
+      "p_a": 0.418391,
+      "m0_a": 0.43,
+      "market_a": 0.383562,
+      "pick": "b",
+      "method_pick": "b_ko",
+      "decision_probability": 0.185104,
+      "confidence": 0.581609,
+      "winner_correct": false,
+      "exact_correct": false,
+      "decision_correct": true
+    },
+    {
+      "fight_id": "ufc335-03",
+      "fighter_a": "Brandon Moreno",
+      "fighter_b": "Charles Johnson",
+      "actual": "a_dec",
+      "p_a": 0.656393,
+      "m0_a": 0.65,
+      "market_a": 0.675573,
+      "pick": "a",
+      "method_pick": "a_dec",
+      "decision_probability": 0.543129,
+      "confidence": 0.656393,
+      "winner_correct": true,
+      "exact_correct": true,
+      "decision_correct": true
+    },
+    {
+      "fight_id": "ufc335-04",
+      "fighter_a": "King Green",
+      "fighter_b": "Jared Gordon",
+      "actual": "b_dec",
+      "p_a": 0.596393,
+      "m0_a": 0.57,
+      "market_a": 0.675573,
+      "pick": "a",
+      "method_pick": "a_dec",
+      "decision_probability": 0.619999,
+      "confidence": 0.596393,
+      "winner_correct": false,
+      "exact_correct": false,
+      "decision_correct": true
+    },
+    {
+      "fight_id": "ufc335-05",
+      "fighter_a": "Damian Pinas",
+      "fighter_b": "Chris Ewert",
+      "actual": "a_ko",
+      "p_a": 0.808283,
+      "m0_a": 0.78,
+      "market_a": 0.89313,
+      "pick": "a",
+      "method_pick": "a_ko",
+      "decision_probability": 0.202177,
+      "confidence": 0.808283,
+      "winner_correct": true,
+      "exact_correct": true,
+      "decision_correct": true
+    },
+    {
+      "fight_id": "ufc335-06",
+      "fighter_a": "Kyler Phillips",
+      "fighter_b": "Ethyn Ewing",
+      "actual": "b_dec",
+      "p_a": 0.397201,
+      "m0_a": 0.43,
+      "market_a": 0.298805,
+      "pick": "b",
+      "method_pick": "b_dec",
+      "decision_probability": 0.551636,
+      "confidence": 0.602799,
+      "winner_correct": true,
+      "exact_correct": true,
+      "decision_correct": true
+    },
+    {
+      "fight_id": "ufc335-07",
+      "fighter_a": "Chase Hooper",
+      "fighter_b": "Chris Padilla",
+      "actual": "no_contest",
+      "p_a": 0.454153,
+      "m0_a": 0.48,
+      "market_a": 0.376611,
+      "pick": "b",
+      "method_pick": "a_sub",
+      "decision_probability": 0.326376,
+      "confidence": 0.545847,
+      "winner_correct": null,
+      "exact_correct": null,
+      "decision_correct": null
+    },
+    {
+      "fight_id": "ufc335-08",
+      "fighter_a": "Chris Gutierrez",
+      "fighter_b": "Cody Haddon",
+      "actual": "b_sub",
+      "p_a": 0.349782,
+      "m0_a": 0.38,
+      "market_a": 0.259128,
+      "pick": "b",
+      "method_pick": "b_dec",
+      "decision_probability": 0.605965,
+      "confidence": 0.650218,
+      "winner_correct": true,
+      "exact_correct": false,
+      "decision_correct": false
+    },
+    {
+      "fight_id": "ufc335-09",
+      "fighter_a": "Quentin Pasley",
+      "fighter_b": "Junior Tafa",
+      "actual": "b_ko",
+      "p_a": 0.650218,
+      "m0_a": 0.62,
+      "market_a": 0.740872,
+      "pick": "a",
+      "method_pick": "a_ko",
+      "decision_probability": 0.23600900000000002,
+      "confidence": 0.650218,
+      "winner_correct": false,
+      "exact_correct": false,
+      "decision_correct": true
+    },
+    {
+      "fight_id": "ufc335-10",
+      "fighter_a": "Jacqueline Cavalcanti",
+      "fighter_b": "Michelle Montague",
+      "actual": "b_ko",
+      "p_a": 0.507201,
+      "m0_a": 0.54,
+      "market_a": 0.408805,
+      "pick": "a",
+      "method_pick": "a_dec",
+      "decision_probability": 0.671296,
+      "confidence": 0.507201,
+      "winner_correct": false,
+      "exact_correct": false,
+      "decision_correct": false
+    },
+    {
+      "fight_id": "ufc335-11",
+      "fighter_a": "Malcolm Wellmaker",
+      "fighter_b": "John Yannis",
+      "actual": "b_dec",
+      "p_a": 0.537799,
+      "m0_a": 0.52,
+      "market_a": 0.591195,
+      "pick": "a",
+      "method_pick": "a_ko",
+      "decision_probability": 0.452355,
+      "confidence": 0.537799,
+      "winner_correct": false,
+      "exact_correct": false,
+      "decision_correct": false
+    },
+    {
+      "fight_id": "ufc335-12",
+      "fighter_a": "Angela Hill",
+      "fighter_b": "Shanelle Dyer",
+      "actual": "a_dec",
+      "p_a": 0.302187,
+      "m0_a": 0.3,
+      "market_a": 0.308748,
+      "pick": "b",
+      "method_pick": "b_dec",
+      "decision_probability": 0.631591,
+      "confidence": 0.697813,
+      "winner_correct": false,
+      "exact_correct": false,
+      "decision_correct": true
+    },
+    {
+      "fight_id": "ufc335-13",
+      "fighter_a": "Roque Conceição",
+      "fighter_b": "Nilson Rojas",
+      "actual": "a_dec",
+      "p_a": 0.58453,
+      "m0_a": 0.56,
+      "market_a": 0.65812,
+      "pick": "a",
+      "method_pick": "a_dec",
+      "decision_probability": 0.469083,
+      "confidence": 0.58453,
+      "winner_correct": true,
+      "exact_correct": true,
+      "decision_correct": false
+    }
+  ],
+  "metrics": {
+    "M1": {
+      "n": 12,
+      "brier": 0.25628144938975,
+      "log_loss": 0.7034880077030423,
+      "correct": 5
+    },
+    "M0": {
+      "n": 12,
+      "brier": 0.2578,
+      "log_loss": 0.7075160814638469,
+      "correct": 5
+    },
+    "frozen_market": {
+      "n": 12,
+      "brier": 0.25831246926441664,
+      "log_loss": 0.7052195904478734,
+      "correct": 6
+    },
+    "exact": 4,
+    "decision_finish": 8,
+    "thresholds": [
+      {
+        "t": 0.6,
+        "n": 6,
+        "correct": 4,
+        "mean_confidence": 0.6776206666666665
+      },
+      {
+        "t": 0.7,
+        "n": 1,
+        "correct": 1,
+        "mean_confidence": 0.808283
+      },
+      {
+        "t": 0.8,
+        "n": 1,
+        "correct": 1,
+        "mean_confidence": 0.808283
+      },
+      {
+        "t": 0.9,
+        "n": 0,
+        "correct": 0,
+        "mean_confidence": null
+      }
+    ],
+    "buckets": [
+      {
+        "lower": 0.5,
+        "n": 6,
+        "correct": 1,
+        "mean_confidence": 0.5618581666666668
+      },
+      {
+        "lower": 0.6,
+        "n": 5,
+        "correct": 3,
+        "mean_confidence": 0.6514882
+      },
+      {
+        "lower": 0.7,
+        "n": 0,
+        "correct": 0,
+        "mean_confidence": null
+      },
+      {
+        "lower": 0.8,
+        "n": 1,
+        "correct": 1,
+        "mean_confidence": 0.808283
+      },
+      {
+        "lower": 0.9,
+        "n": 0,
+        "correct": 0,
+        "mean_confidence": null
+      }
+    ]
+  }
+}
