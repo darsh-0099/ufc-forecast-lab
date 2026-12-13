@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-13",
+  "forecast_blob": "db6bc43ddbb66d3b90fd4da7ccf31e14171d91c2",
+  "evidence_blob": "03b03941666fdb1a836793aefa37730a60360229",
+  "verifier_blob": "e1c7ca50519331f198d77120adead2e7cc30aa5a",
+  "execution": "unmodified verifyForecast function in JavaScript",
+  "result": {
+    "event_id": "ufc-335",
+    "fights": 13,
+    "total_draws": 1300000,
+    "exact_replay": true
+  }
+}
