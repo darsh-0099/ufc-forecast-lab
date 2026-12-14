@@ -1,0 +1,119 @@
+{
+  "event_id": "ufc-335",
+  "date": "2026-12-14",
+  "supersedes_scorecard_blob": "543f42a93a30d7ac8f6fc7be68fe428bf9f441d1",
+  "forecast_blob": "db6bc43ddbb66d3b90fd4da7ccf31e14171d91c2",
+  "sources": [
+    "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
+    "https://www.ufc.com/athlete/michelle-montague",
+    "https://www.ufc.com/news/official-weigh-in-results-ufc-335-oliveira-vs-lopes"
+  ],
+  "correction": {
+    "fight_id": "ufc335-10",
+    "previous": "b_ko",
+    "actual": "b_sub",
+    "method": "technical submission (kimura)",
+    "round": 2,
+    "time": "2:20",
+    "frozen_actual_branch_probability_before": 0.014784,
+    "frozen_actual_branch_probability_after": 0.192192
+  },
+  "metrics_unchanged": {
+    "M1": {
+      "n": 12,
+      "brier": 0.25628144938975,
+      "log_loss": 0.7034880077030423,
+      "correct": 5
+    },
+    "M0": {
+      "n": 12,
+      "brier": 0.2578,
+      "log_loss": 0.7075160814638469,
+      "correct": 5
+    },
+    "frozen_market": {
+      "n": 12,
+      "brier": 0.25831246926441664,
+      "log_loss": 0.7052195904478734,
+      "correct": 6
+    },
+    "exact": 4,
+    "decision_finish": 8,
+    "thresholds": [
+      {
+        "t": 0.6,
+        "n": 6,
+        "correct": 4,
+        "mean_confidence": 0.6776206666666665
+      },
+      {
+        "t": 0.7,
+        "n": 1,
+        "correct": 1,
+        "mean_confidence": 0.808283
+      },
+      {
+        "t": 0.8,
+        "n": 1,
+        "correct": 1,
+        "mean_confidence": 0.808283
+      },
+      {
+        "t": 0.9,
+        "n": 0,
+        "correct": 0,
+        "mean_confidence": null
+      }
+    ],
+    "buckets": [
+      {
+        "lower": 0.5,
+        "n": 6,
+        "correct": 1,
+        "mean_confidence": 0.5618581666666668
+      },
+      {
+        "lower": 0.6,
+        "n": 5,
+        "correct": 3,
+        "mean_confidence": 0.6514882
+      },
+      {
+        "lower": 0.7,
+        "n": 0,
+        "correct": 0,
+        "mean_confidence": null
+      },
+      {
+        "lower": 0.8,
+        "n": 1,
+        "correct": 1,
+        "mean_confidence": 0.808283
+      },
+      {
+        "lower": 0.9,
+        "n": 0,
+        "correct": 0,
+        "mean_confidence": null
+      }
+    ]
+  },
+  "validation": {
+    "eligible": 12,
+    "exact": 4,
+    "decision_finish": 8
+  },
+  "weigh_in_clarification": {
+    "pasley": 214.5,
+    "tafa": 221.5,
+    "reported_catchweight_limit": 222,
+    "green": 164.5,
+    "gordon": 164.5,
+    "green_gordon_catchweight": 165,
+    "limitation": "Official published weights do not establish original contractual limits or penalties."
+  },
+  "limitations": [
+    "Closing odds timestamps remain unverified.",
+    "Original forecast and scorecard preserved; consumers must apply this amendment."
+  ]
+}
